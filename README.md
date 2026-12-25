@@ -2,6 +2,14 @@
 
 基于微软 Edge TTS 的本地文本转语音工具，使用 FastAPI 后端 + 纯 HTML 前端。
 
+## 界面预览
+
+![桌面端界面](docs/screenshot-desktop.png)
+
+移动端：
+
+<img src="docs/screenshot-mobile.png" alt="移动端界面" width="320">
+
 ## 功能特性
 
 - **文本转语音**：支持中文普通话和美国英语
@@ -89,6 +97,9 @@ python server.py
 ├── server.py        # FastAPI 后端服务
 ├── index.html       # 前端页面（纯 HTML/CSS/JS）
 ├── requirements.txt # Python 依赖
+├── docs/
+│   ├── screenshot-desktop.png # 桌面端界面截图
+│   └── screenshot-mobile.png  # 移动端界面截图
 └── README.md        # 项目文档
 ```
 
@@ -102,10 +113,11 @@ FastAPI 后端服务，提供以下功能：
 ### index.html
 
 纯前端页面，包含：
-- 现代化深色主题 UI
+- 暖纸色编辑排版风格 UI（桌面端两栏、移动端单列）
 - 语音选择下拉框（按语言分组）
-- 语速/音量滑块调节
-- 音频播放和下载功能
+- 语速/音量/音调滑块调节
+- 字幕开关、音频播放、MP3 与 SRT 字幕下载
+- 本地保存上次设置、生成中可取消、Ctrl+Enter 快捷生成
 
 ## API 文档
 
